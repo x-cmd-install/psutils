@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/rrthomas/psutils/releases/384101975",
-  "assets_url": "https://api.github.com/repos/rrthomas/psutils/releases/384101975/assets",
-  "upload_url": "https://uploads.github.com/repos/rrthomas/psutils/releases/384101975/assets{?name,label}",
-  "html_url": "https://github.com/rrthomas/psutils/releases/tag/v3.3.17",
-  "id": 384101975,
+  "url": "https://api.github.com/repos/rrthomas/psutils/releases/479869941",
+  "assets_url": "https://api.github.com/repos/rrthomas/psutils/releases/479869941/assets",
+  "upload_url": "https://uploads.github.com/repos/rrthomas/psutils/releases/479869941/assets{?name,label}",
+  "html_url": "https://github.com/rrthomas/psutils/releases/tag/v3.3.18",
+  "id": 479869941,
   "author": {
     "login": "rrthomas",
     "id": 17382,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAGyoz84W5O5X",
-  "tag_name": "v3.3.17",
+  "node_id": "RE_kwDOAGyoz84cmjv1",
+  "tag_name": "v3.3.18",
   "target_commitish": "main",
-  "name": "Release v3.3.17",
+  "name": "Release v3.3.18",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-09-07T13:12:27Z",
-  "updated_at": "2026-09-07T13:15:44Z",
-  "published_at": "2026-09-07T13:15:44Z",
+  "created_at": "2026-12-12T21:46:27Z",
+  "updated_at": "2026-12-12T21:57:00Z",
+  "published_at": "2026-12-12T21:57:00Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/rrthomas/psutils/releases/assets/548817778",
-      "id": 548817778,
-      "node_id": "RA_kwDOAGyoz84gtkty",
-      "name": "psutils-3.3.17-py3-none-any.whl",
+      "url": "https://api.github.com/repos/rrthomas/psutils/releases/assets/871938344",
+      "id": 871938344,
+      "node_id": "RA_kwDOAGyoz84z-Lko",
+      "name": "psutils-3.3.18-py3-none-any.whl",
       "label": "",
       "uploader": {
         "login": "rrthomas",
@@ -65,18 +65,18 @@
       },
       "content_type": "application/octet-stream",
       "state": "uploaded",
-      "size": 55328,
-      "digest": "sha256:de0289f2eac5966c2481a02cfa6eed0dc0f8e67115356eb44dbab429610f5970",
-      "download_count": 8,
-      "created_at": "2026-09-07T13:15:44Z",
-      "updated_at": "2026-09-07T13:15:44Z",
-      "browser_download_url": "https://github.com/rrthomas/psutils/releases/download/v3.3.17/psutils-3.3.17-py3-none-any.whl"
+      "size": 55571,
+      "digest": "sha256:542e100624d25436091451470403bf02e02cd6004b4488edb16e75572b05ce36",
+      "download_count": 1,
+      "created_at": "2026-12-12T21:56:59Z",
+      "updated_at": "2026-12-12T21:56:59Z",
+      "browser_download_url": "https://github.com/rrthomas/psutils/releases/download/v3.3.18/psutils-3.3.18-py3-none-any.whl"
     },
     {
-      "url": "https://api.github.com/repos/rrthomas/psutils/releases/assets/548817777",
-      "id": 548817777,
-      "node_id": "RA_kwDOAGyoz84gtktx",
-      "name": "psutils-3.3.17.tar.gz",
+      "url": "https://api.github.com/repos/rrthomas/psutils/releases/assets/871938346",
+      "id": 871938346,
+      "node_id": "RA_kwDOAGyoz84z-Lkq",
+      "name": "psutils-3.3.18.tar.gz",
       "label": "",
       "uploader": {
         "login": "rrthomas",
@@ -101,15 +101,15 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 1255066,
-      "digest": "sha256:3ff76cc9f9fb535ec553d1591de56d6dbaa0d9f4df86778f6a49731ebd764cdf",
-      "download_count": 193,
-      "created_at": "2026-09-07T13:15:44Z",
-      "updated_at": "2026-09-07T13:15:44Z",
-      "browser_download_url": "https://github.com/rrthomas/psutils/releases/download/v3.3.17/psutils-3.3.17.tar.gz"
+      "size": 1254570,
+      "digest": "sha256:919009e207d0620897a564af64f1f4b598764afd2900f3a3facfdd219f06739b",
+      "download_count": 11,
+      "created_at": "2026-12-12T21:56:59Z",
+      "updated_at": "2026-12-12T21:56:59Z",
+      "browser_download_url": "https://github.com/rrthomas/psutils/releases/download/v3.3.18/psutils-3.3.18.tar.gz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/rrthomas/psutils/tarball/v3.3.17",
-  "zipball_url": "https://api.github.com/repos/rrthomas/psutils/zipball/v3.3.17",
-  "body": "This release fixes a bug in `psresize` which made the `--height` option ineffective. Thanks to Xabier Bello for the report.\n"
+  "tarball_url": "https://api.github.com/repos/rrthomas/psutils/tarball/v3.3.18",
+  "zipball_url": "https://api.github.com/repos/rrthomas/psutils/zipball/v3.3.18",
+  "body": "This release improves parsing of PostScript `BoundingBox` comments, coping with negative coordinates, and giving better error messages. Thanks to Dan McMahill for the fixes."
 }
