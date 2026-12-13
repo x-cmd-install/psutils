@@ -14,11 +14,11 @@ x install psutils
 
 ## Code insight
 
-Total: **3,266** lines of code across **35** files in the top 5 languages.
+Total: **3,295** lines of code across **35** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 3,151 | 126 | 439 | 31 |
+| Python | 3,180 | 128 | 441 | 31 |
 | Toml | 80 | 0 | 9 | 1 |
 | Makefile | 22 | 4 | 7 | 1 |
 | Autoconf | 13 | 0 | 0 | 1 |
@@ -31,35 +31,35 @@ Total: **3,266** lines of code across **35** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v3.3.17` (2026-09-07)
-- **Last commit**: 2026-09-07
+- **Latest**: `v3.3.18` (2026-12-12)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 56 · **Forks**: 13 · **Open issues**: 81 · **Contributors**: 7
+- **Stars**: 56 · **Forks**: 13 · **Open issues**: 82 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 46 · **Merged PRs**: 8 · **Open PRs**: 1 · **Closed issues**: 74 · **Open issues**: 7 · **Commits**: 741
+- **Releases**: 47 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 74 · **Open issues**: 8 · **Commits**: 746
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-15 | 2 | 0 | 1 | 2 | 1 | 12 |
-| 360d | 2025-12-17 | 3 | 0 | 1 | 2 | 1 | 17 |
-| last720d | 2024-12-22 | 10 | 3 | 1 | 13 | 4 | 61 |
+| 30d | 2026-11-13 | 1 | 1 | 0 | 0 | 1 | 5 |
+| last60d | 2026-10-14 | 1 | 1 | 0 | 0 | 1 | 5 |
+| 90d | 2026-09-14 | 1 | 1 | 0 | 0 | 2 | 5 |
+| last180d | 2026-06-16 | 3 | 1 | 0 | 2 | 2 | 17 |
+| 360d | 2025-12-18 | 4 | 1 | 0 | 2 | 2 | 22 |
+| last720d | 2024-12-23 | 11 | 4 | 0 | 13 | 5 | 66 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [psutils-3.3.17-py3-none-any.whl](https://github.com/rrthomas/psutils/releases/download/v3.3.17/psutils-3.3.17-py3-none-any.whl) | 54.0 KiB | `other` |
-| [psutils-3.3.17.tar.gz](https://github.com/rrthomas/psutils/releases/download/v3.3.17/psutils-3.3.17.tar.gz) | 1.2 MiB | `native/unknown` |
+| [psutils-3.3.18-py3-none-any.whl](https://github.com/rrthomas/psutils/releases/download/v3.3.18/psutils-3.3.18-py3-none-any.whl) | 54.3 KiB | `other` |
+| [psutils-3.3.18.tar.gz](https://github.com/rrthomas/psutils/releases/download/v3.3.18/psutils-3.3.18.tar.gz) | 1.2 MiB | `native/unknown` |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for psutils lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:13:18Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:55:05Z._

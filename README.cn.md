@@ -14,11 +14,11 @@ x install psutils
 
 ## 代码洞察
 
-合计: **3,266** 行代码（覆盖前 5 种语言、共 **35** 个文件）。
+合计: **3,295** 行代码（覆盖前 5 种语言、共 **35** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 3,151 | 126 | 439 | 31 |
+| Python | 3,180 | 128 | 441 | 31 |
 | Toml | 80 | 0 | 9 | 1 |
 | Makefile | 22 | 4 | 7 | 1 |
 | Autoconf | 13 | 0 | 0 | 1 |
@@ -31,35 +31,35 @@ x install psutils
 
 ## 发布
 
-- **最新版本**: `v3.3.17` (2026-09-07)
-- **最近提交**: 2026-09-07
+- **最新版本**: `v3.3.18` (2026-12-12)
+- **最近提交**: 2026-12-12
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 56 · **Fork**: 13 · **开放 issue**: 81 · **贡献者**: 7
+- **Star**: 56 · **Fork**: 13 · **开放 issue**: 82 · **贡献者**: 8
 
 ## 累计统计
 
-- **发布数**: 46 · **已合并 PR**: 8 · **开放 PR**: 1 · **已关闭 issue**: 74 · **开放 issue**: 7 · **提交数**: 741
+- **发布数**: 47 · **已合并 PR**: 9 · **开放 PR**: 0 · **已关闭 issue**: 74 · **开放 issue**: 8 · **提交数**: 746
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-15 | 2 | 0 | 1 | 2 | 1 | 12 |
-| 360d | 2025-12-17 | 3 | 0 | 1 | 2 | 1 | 17 |
-| last720d | 2024-12-22 | 10 | 3 | 1 | 13 | 4 | 61 |
+| 30d | 2026-11-13 | 1 | 1 | 0 | 0 | 1 | 5 |
+| last60d | 2026-10-14 | 1 | 1 | 0 | 0 | 1 | 5 |
+| 90d | 2026-09-14 | 1 | 1 | 0 | 0 | 2 | 5 |
+| last180d | 2026-06-16 | 3 | 1 | 0 | 2 | 2 | 17 |
+| 360d | 2025-12-18 | 4 | 1 | 0 | 2 | 2 | 22 |
+| last720d | 2024-12-23 | 11 | 4 | 0 | 13 | 5 | 66 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [psutils-3.3.17-py3-none-any.whl](https://github.com/rrthomas/psutils/releases/download/v3.3.17/psutils-3.3.17-py3-none-any.whl) | 54.0 KiB | `other` |
-| [psutils-3.3.17.tar.gz](https://github.com/rrthomas/psutils/releases/download/v3.3.17/psutils-3.3.17.tar.gz) | 1.2 MiB | `native/unknown` |
+| [psutils-3.3.18-py3-none-any.whl](https://github.com/rrthomas/psutils/releases/download/v3.3.18/psutils-3.3.18-py3-none-any.whl) | 54.3 KiB | `other` |
+| [psutils-3.3.18.tar.gz](https://github.com/rrthomas/psutils/releases/download/v3.3.18/psutils-3.3.18.tar.gz) | 1.2 MiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -70,4 +70,4 @@ psutils 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T16:13:18Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T14:55:05Z._
