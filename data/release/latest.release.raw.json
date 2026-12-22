@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1254570,
       "digest": "sha256:919009e207d0620897a564af64f1f4b598764afd2900f3a3facfdd219f06739b",
-      "download_count": 59,
+      "download_count": 60,
       "created_at": "2026-12-12T21:56:59Z",
       "updated_at": "2026-12-12T21:56:59Z",
       "browser_download_url": "https://github.com/rrthomas/psutils/releases/download/v3.3.18/psutils-3.3.18.tar.gz"
